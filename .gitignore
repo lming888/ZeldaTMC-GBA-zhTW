@@ -1,0 +1,5 @@
+*.gba
+*.sav
+*.sa1
+*.ss[0-9]
+.DS_Store
